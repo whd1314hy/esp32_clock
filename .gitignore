@@ -1,0 +1,15 @@
+build/
+build_m1/
+managed_components/
+.cache/
+sdkconfig
+sdkconfig.old
+*.bin
+*.elf
+*.map
+*.log
+.vscode/
+webui/node_modules/
+webui/dist/
+webui/*.timestamp-*.mjs
+docs/联调账号-本地.md
